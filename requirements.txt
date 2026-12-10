@@ -1,0 +1,13 @@
+yfinance
+pandas
+numpy
+pandas-ta
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+streamlit
+textblob
+feedparser
+pytz
+matplotlib
